@@ -1,0 +1,5 @@
+familia,modelo,MAE_val,RMSE_val,R2_val,origem,modelo_principal
+Dummy,Dummy (mediana),184.859,783.321,-0.013,03 — Básicos,False
+Linear,OLS + log,147.187,743.254,0.088,03 — Básicos,False
+Random Forest,"RF base (log1p, Config C)",136.548,733.953,0.111,04 — Avançados,False
+HistGradientBoosting,"HistGradientBoosting otimizado (log1p, Config C)",134.556,731.814,0.116,04 — Avançados,True

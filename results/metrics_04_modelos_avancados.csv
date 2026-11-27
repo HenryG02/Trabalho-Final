@@ -1,0 +1,10 @@
+modelo,particao,MAE_val,RMSE_val,R2_val,MAE_treino,R2_treino,n_prev_negativas_val,MAE_cv_treino,vies_medio_val,gap_MAE_pct_vs_Dummy,modelo_final_pela_cv
+"RF base (escala original, Config C)",validacao,151.733,731.614,0.116,92.147,0.564,0,,-11.449,-17.92,False
+"RF base (log1p, Config C)",validacao,136.548,733.953,0.111,72.453,0.374,0,,-58.271,-26.134,False
+"HistGradientBoosting (log1p, Config C)",validacao,134.674,728.016,0.125,100.217,0.337,0,,-57.066,-27.148,False
+"RF base (log1p, Config A (Estruturais))",validacao,158.999,749.071,0.074,141.197,0.144,0,,-67.013,-13.989,False
+"HistGradientBoosting (log1p, Config A (Estruturais))",validacao,157.767,744.471,0.085,143.873,0.112,0,,-69.02,-14.655,False
+"RF base (log1p, Config B (Estrut. + Localização))",validacao,141.916,733.706,0.111,94.763,0.287,0,,-56.158,-23.23,False
+"HistGradientBoosting (log1p, Config B (Estrut. + Localização))",validacao,141.411,729.901,0.12,119.349,0.203,0,,-60.54,-23.503,False
+"RF otimizado (log1p, Config C)",validacao,136.548,733.953,0.111,72.453,0.374,0,128.051,-58.271,-26.134,False
+"HistGradientBoosting otimizado (log1p, Config C)",validacao,134.556,731.814,0.116,100.376,0.363,0,122.874,-59.094,-27.212,True

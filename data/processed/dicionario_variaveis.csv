@@ -1,0 +1,51 @@
+variable,description,type,missing_values,missing_percentage
+id,Identificador único do anúncio.,int64,0,0.0
+host_id,Identificador único do anfitrião.,int64,0,0.0
+hosts_time_as_user_years,"Tempo de cadastro do anfitrião como usuário, em anos.",int64,0,0.0
+hosts_time_as_user_months,Meses adicionais de cadastro como usuário.,int64,0,0.0
+hosts_time_as_host_years,"Tempo de atuação do anfitrião na plataforma, em anos.",int64,0,0.0
+hosts_time_as_host_months,Meses adicionais de atuação como anfitrião.,int64,0,0.0
+host_is_superhost,Indica se o anfitrião possui o status Superhost.,str,0,0.0
+host_listings_count,Quantidade de anúncios associados ao anfitrião.,int64,0,0.0
+host_has_profile_pic,Indica se o anfitrião possui foto de perfil.,str,0,0.0
+host_identity_verified,Indica se a identidade do anfitrião foi verificada.,str,0,0.0
+neighbourhood_cleansed,"Bairro do imóvel, conforme classificação da plataforma.",str,0,0.0
+neighbourhood_group_cleansed,Região administrativa do imóvel.,str,0,0.0
+latitude,Latitude geográfica do imóvel.,float64,0,0.0
+longitude,Longitude geográfica do imóvel.,float64,0,0.0
+property_type,Tipo de propriedade anunciada.,str,0,0.0
+room_type,Tipo de acomodação oferecida.,str,0,0.0
+accommodates,Quantidade máxima de hóspedes acomodados.,int64,0,0.0
+bedrooms,Quantidade de quartos do imóvel.,float64,59,0.14
+beds,Quantidade de camas disponíveis.,float64,379,0.89
+price,"Preço anunciado por diária, em reais.",float64,0,0.0
+minimum_nights,Quantidade mínima de noites permitida.,float64,104,0.24
+maximum_nights,Quantidade máxima de noites permitida.,float64,104,0.24
+maximum_minimum_nights,Maior valor de noites mínimas registrado para o anúncio.,float64,104,0.24
+minimum_maximum_nights,Menor valor de noites máximas registrado para o anúncio.,float64,104,0.24
+minimum_nights_avg_ntm,Média de noites mínimas para o próximo mês.,float64,0,0.0
+maximum_nights_avg_ntm,Média de noites máximas para o próximo mês.,float64,0,0.0
+has_availability,Indica se o anúncio possui disponibilidade.,str,2,0.0
+availability_30,Quantidade de dias disponíveis nos próximos 30 dias.,int64,0,0.0
+availability_60,Quantidade de dias disponíveis nos próximos 60 dias.,int64,0,0.0
+availability_90,Quantidade de dias disponíveis nos próximos 90 dias.,int64,0,0.0
+availability_365,Quantidade de dias disponíveis nos próximos 365 dias.,int64,0,0.0
+number_of_reviews,Quantidade total de avaliações recebidas.,int64,0,0.0
+number_of_reviews_ltm,Quantidade de avaliações nos últimos 12 meses.,int64,0,0.0
+number_of_reviews_l30d,Quantidade de avaliações nos últimos 30 dias.,int64,0,0.0
+availability_eoy,Quantidade de dias disponíveis até o final do ano.,int64,0,0.0
+number_of_reviews_ly,Quantidade de avaliações no último ano.,int64,0,0.0
+first_review,Data da primeira avaliação recebida.,str,5444,12.8
+last_review,Data da avaliação mais recente.,str,5444,12.8
+review_scores_rating,Nota geral média do anúncio.,float64,5444,12.8
+review_scores_accuracy,Nota média referente à precisão do anúncio.,float64,5472,12.86
+review_scores_cleanliness,Nota média referente à limpeza.,float64,5471,12.86
+review_scores_checkin,Nota média referente ao processo de entrada.,float64,5473,12.87
+review_scores_communication,Nota média referente à comunicação.,float64,5473,12.87
+review_scores_location,Nota média referente à localização.,float64,5472,12.86
+review_scores_value,Nota média referente ao custo-benefício.,float64,5472,12.86
+calculated_host_listings_count,Quantidade calculada de anúncios do anfitrião.,int64,0,0.0
+calculated_host_listings_count_entire_homes,Quantidade calculada de anúncios de imóveis inteiros do anfitrião.,int64,0,0.0
+calculated_host_listings_count_private_rooms,Quantidade calculada de anúncios de quartos privados do anfitrião.,int64,0,0.0
+calculated_host_listings_count_shared_rooms,Quantidade calculada de anúncios de quartos compartilhados do anfitrião.,int64,0,0.0
+reviews_per_month,Média mensal de avaliações recebidas.,float64,5444,12.8

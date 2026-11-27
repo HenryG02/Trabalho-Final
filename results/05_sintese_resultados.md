@@ -1,0 +1,9 @@
+**Desempenho preditivo.** O baseline de mediana apresentou MAE de R\$ 208,10. O modelo principal, **HistGradientBoosting otimizado (log1p, Config C)**, selecionado na validação, apresentou MAE de R\$ 152,47, RMSE de R\$ 760,29 e R² de 0.115 no teste. A redução relativa do MAE frente ao baseline foi de 26,7%. O modelo linear selecionado obteve MAE de R\$ 167,38.
+
+**Comparação entre ensembles.** Os MAEs no teste foram R\$ 152,24 para Random Forest e R\$ 152,47 para HistGradientBoosting, com diferença de R\$ 0,23. A escolha do modelo principal segue o MAE de validação definido no protocolo.
+
+**Hipótese de pesquisa.** Os resultados do teste sustentam descritivamente a hipótese de vantagem não linear pelo MAE: o ensemble selecionado na validação obteve erro 8,9% menor que o modelo linear. A comparação é válida para as configurações avaliadas e para as partições por anfitrião, não para todos os algoritmos ou mercados de hospedagem. O resultado não constitui demonstração de causalidade nem de significância estatística.
+
+**Interpretação.** A análise exploratória anterior identificou forte assimetria de preços e heterogeneidade por localização, tipo de acomodação e capacidade. Os experimentos de ablação e transformação complementam esses achados, indicando a contribuição preditiva dos grupos de atributos e o efeito empírico da escala da resposta. O RMSE, mais sensível a erros extremos, deve ser interpretado junto ao MAE; um bom desempenho relativo em MAE não implica boa previsão de todos os anúncios.
+
+**Conclusão.** A capacidade de prever preços anunciados deve ser avaliada em relação ao baseline e às limitações da amostra. Os resultados quantificam o desempenho fora da amostra para anfitriões não vistos e permitem avaliar a hipótese proposta sem reutilizar o teste para ajustar modelos.

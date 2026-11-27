@@ -1,0 +1,7 @@
+modelo,particao,MAE_val,RMSE_val,R2_val,MAE_treino,R2_treino,n_prev_negativas_val,MAE_cv_treino,vies_medio_val,gap_MAE_pct_vs_Dummy,modelo_final_pela_cv
+Dummy (mediana),validacao,184.859,783.321,-0.013,169.433,-0.014,0.0,,88.747,0.0,False
+OLS (baseline),validacao,176.917,746.62,0.08,166.09,0.153,71.0,176.83,5.234,-4.296,False
+Ridge alpha=100 (grid oficial),validacao,173.778,742.923,0.089,163.242,0.145,40.0,170.052,6.703,-5.995,False
+Ridge alpha=10000 (grid ampliado),validacao,170.712,749.763,0.072,159.94,0.11,9.0,162.675,9.551,-7.653,False
+OLS + log,validacao,147.187,743.254,0.088,134.961,0.13,0.0,141.227,58.255,-20.379,False
+Ridge + log alpha=100 (grid oficial),validacao,148.341,745.828,0.082,135.924,0.112,0.0,141.07,61.411,-19.755,True

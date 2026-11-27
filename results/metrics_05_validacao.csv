@@ -1,0 +1,16 @@
+modelo,MAE_val,RMSE_val,R2_val,origem
+Dummy (mediana),184.859,783.321,-0.013,03 — Básicos
+OLS (baseline),176.917,746.62,0.08,03 — Básicos
+Ridge alpha=100 (grid oficial),173.778,742.923,0.089,03 — Básicos
+Ridge alpha=10000 (grid ampliado),170.712,749.763,0.072,03 — Básicos
+OLS + log,147.187,743.254,0.088,03 — Básicos
+Ridge + log alpha=100 (grid oficial),148.341,745.828,0.082,03 — Básicos
+"RF base (escala original, Config C)",151.733,731.614,0.116,04 — Avançados
+"RF base (log1p, Config C)",136.548,733.953,0.111,04 — Avançados
+"HistGradientBoosting (log1p, Config C)",134.674,728.016,0.125,04 — Avançados
+"RF base (log1p, Config A (Estruturais))",158.999,749.071,0.074,04 — Avançados
+"HistGradientBoosting (log1p, Config A (Estruturais))",157.767,744.471,0.085,04 — Avançados
+"RF base (log1p, Config B (Estrut. + Localização))",141.916,733.706,0.111,04 — Avançados
+"HistGradientBoosting (log1p, Config B (Estrut. + Localização))",141.411,729.901,0.12,04 — Avançados
+"RF otimizado (log1p, Config C)",136.548,733.953,0.111,04 — Avançados
+"HistGradientBoosting otimizado (log1p, Config C)",134.556,731.814,0.116,04 — Avançados
